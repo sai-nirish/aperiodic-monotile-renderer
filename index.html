@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Aperiodic Monotile Renderer</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <section class="panel">
+        <p class="eyebrow">Animated Canvas Study</p>
+        <h1>Hat Monotile Renderer</h1>
+        <p class="lede">
+          A deterministic nonrepeating placement sequence renders a patch of hat
+          monotiles one tile at a time so the construction is easy to inspect.
+        </p>
+        <div class="controls">
+          <button id="start-button" type="button">Start</button>
+          <button id="reset-button" type="button">Reset</button>
+          <label class="slider">
+            <span>Latency</span>
+            <input id="delay-input" type="range" min="20" max="400" value="110" />
+            <output id="delay-output" for="delay-input">110 ms</output>
+          </label>
+        </div>
+        <dl class="stats">
+          <div>
+            <dt>Tiles</dt>
+            <dd id="tile-count">0 / 0</dd>
+          </div>
+          <div>
+            <dt>Sequence</dt>
+            <dd>Fibonacci inflation</dd>
+          </div>
+        </dl>
+      </section>
+      <section class="stage">
+        <canvas id="scene" width="1280" height="880"></canvas>
+      </section>
+    </main>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
